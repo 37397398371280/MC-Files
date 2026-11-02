@@ -1,4 +1,4 @@
-/robots.txt /robots.txt 200
-/ads.txt /ads.txt 200
-/ https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing 301
-/* /404.html 404
+/robots.txt    /robots.txt    200
+/ads.txt       /ads.txt       200
+/              https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing    301
+/*             /404.html      200

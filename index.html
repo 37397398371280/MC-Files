@@ -1,1 +1,37 @@
-<link rel="icon" href="data:,">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting... - mcfiles.net</title>
+</head>
+<body>
+    <h1>Redirecting...</h1>
+    <p>You will be redirected in <span id="countdown">5</span> seconds.</p>
+    <p><a id="dest-link" href="https://example.com">Click here if you are not redirected automatically.</a></p>
+    
+    <hr>
+    <p><a href="terms.html">Terms of Use & Privacy Policy</a></p>
+
+    <script>
+        // Replace with your actual destination URL (Google Drive link, external page, etc.)
+        const DESTINATION_URL = "https://example.com";
+        
+        document.getElementById("dest-link").href = DESTINATION_URL;
+
+        let secondsLeft = 5;
+        const countdownEl = document.getElementById("countdown");
+
+        const timer = setInterval(() => {
+            secondsLeft--;
+            if (countdownEl) {
+                countdownEl.textContent = secondsLeft;
+            }
+            if (secondsLeft <= 0) {
+                clearInterval(timer);
+                window.location.replace(DESTINATION_URL);
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

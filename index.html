@@ -9,14 +9,14 @@
 <body>
     <h1>Redirecting...</h1>
     <p>You will be redirected in <span id="countdown">5</span> seconds.</p>
-    <!-- href is set to # so the mobile OS doesn't recognize it as a Google Docs link -->
     <p><a id="dest-link" href="#">Click here if you are not redirected automatically.</a></p>
     
     <hr>
     <p><a href="terms.html">Terms of Use & Privacy Policy</a></p>
 
     <script>
-        const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
+        // Changed /edit?usp=sharing to /preview to keep the user inside the mobile browser
+        const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/preview";
         const destLink = document.getElementById("dest-link");
 
         let secondsLeft = 5;
@@ -33,7 +33,7 @@
             }
         }, 1000);
 
-        // Intercept click safely without letting the mobile OS detect a deep-link URL
+        // Intercept click to ensure manual clicks also use JS navigation in-browser
         destLink.addEventListener("click", (e) => {
             e.preventDefault();
             clearInterval(timer);

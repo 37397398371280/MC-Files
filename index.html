@@ -16,16 +16,8 @@
 
     <script>
         const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
-        const destLink = document.getElementById("dest-link");
         
-        destLink.href = DESTINATION_URL;
-
-        // Intercept manual clicks to use window.location.replace instead of native link navigation
-        destLink.addEventListener("click", (e) => {
-            e.preventDefault();
-            clearInterval(timer);
-            window.location.replace(DESTINATION_URL);
-        });
+        document.getElementById("dest-link").href = DESTINATION_URL;
 
         let secondsLeft = 5;
         const countdownEl = document.getElementById("countdown");

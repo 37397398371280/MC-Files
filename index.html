@@ -5,33 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Redirecting... - mcfiles.net</title>
     <link rel="icon" href="data:,">
-    <style>
-        .fake-link {
-            color: #0066cc;
-            text-decoration: underline;
-            cursor: pointer;
-        }
-    </style>
 </head>
 <body>
     <h1>Redirecting...</h1>
     <p>You will be redirected in <span id="countdown">5</span> seconds.</p>
-    <!-- Completely removed href; uses a styled span triggered purely by JS -->
-    <p><span id="dest-link" class="fake-link">Click here if you are not redirected automatically.</span></p>
+    <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
     
     <hr>
     <p><a href="terms.html">Terms of Use & Privacy Policy</a></p>
 
     <script>
-        const DESKTOP_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
-        const MOBILE_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/mobilebasic";
-
-        // Detect mobile phones & tablets
-        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
-                         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
-        const DESTINATION_URL = isMobile ? MOBILE_URL : DESKTOP_URL;
+        const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
         const destLink = document.getElementById("dest-link");
+        
+        destLink.href = DESTINATION_URL;
+
+        // Intercept manual clicks to use window.location.replace instead of native link navigation
+        destLink.addEventListener("click", (e) => {
+            e.preventDefault();
+            clearInterval(timer);
+            window.location.replace(DESTINATION_URL);
+        });
 
         let secondsLeft = 5;
         const countdownEl = document.getElementById("countdown");
@@ -46,12 +40,6 @@
                 window.location.replace(DESTINATION_URL);
             }
         }, 1000);
-
-        // Handle click entirely in JS with no href present anywhere
-        destLink.addEventListener("click", () => {
-            clearInterval(timer);
-            window.location.replace(DESTINATION_URL);
-        });
     </script>
 </body>
 </html>

@@ -16,8 +16,9 @@
 
     <script>
         const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
-        
-        document.getElementById("dest-link").href = DESTINATION_URL;
+        const destLink = document.getElementById("dest-link");
+
+        destLink.href = DESTINATION_URL;
 
         let secondsLeft = 5;
         const countdownEl = document.getElementById("countdown");
@@ -32,6 +33,13 @@
                 window.location.replace(DESTINATION_URL);
             }
         }, 1000);
+
+        // Force manual click to use JS navigation instead of triggering mobile Universal Links / App Links
+        destLink.addEventListener("click", (e) => {
+            e.preventDefault();
+            clearInterval(timer);
+            window.location.replace(DESTINATION_URL);
+        });
     </script>
 </body>
 </html>

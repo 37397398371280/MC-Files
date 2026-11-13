@@ -18,12 +18,15 @@
         const DESKTOP_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
         const MOBILE_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/mobilebasic";
 
-        // Detect mobile phones & tablets (including iPads running iPadOS in desktop mode)
+        // Detect mobile phones & tablets
         const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
                          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
         const DESTINATION_URL = isMobile ? MOBILE_URL : DESKTOP_URL;
         const destLink = document.getElementById("dest-link");
+
+        // Set the actual destination URL directly in the href attribute
+        destLink.href = DESTINATION_URL;
 
         let secondsLeft = 5;
         const countdownEl = document.getElementById("countdown");
@@ -39,11 +42,9 @@
             }
         }, 1000);
 
-        // Keep href="#" and handle clicks via JS so the mobile OS doesn't intercept the tap
-        destLink.addEventListener("click", (e) => {
-            e.preventDefault();
+        // Stop timer if user clicks the link manually
+        destLink.addEventListener("click", () => {
             clearInterval(timer);
-            window.location.replace(DESTINATION_URL);
         });
     </script>
 </body>

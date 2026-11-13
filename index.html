@@ -5,11 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Redirecting... - mcfiles.net</title>
     <link rel="icon" href="data:,">
+    <style>
+        .fake-link {
+            color: #0066cc;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
     <h1>Redirecting...</h1>
     <p>You will be redirected in <span id="countdown">5</span> seconds.</p>
-    <p><a id="dest-link" href="#">Click here if you are not redirected automatically.</a></p>
+    <!-- Completely removed href; uses a styled span triggered purely by JS -->
+    <p><span id="dest-link" class="fake-link">Click here if you are not redirected automatically.</span></p>
     
     <hr>
     <p><a href="terms.html">Terms of Use & Privacy Policy</a></p>
@@ -25,9 +33,6 @@
         const DESTINATION_URL = isMobile ? MOBILE_URL : DESKTOP_URL;
         const destLink = document.getElementById("dest-link");
 
-        // Set the actual destination URL directly in the href attribute
-        destLink.href = DESTINATION_URL;
-
         let secondsLeft = 5;
         const countdownEl = document.getElementById("countdown");
 
@@ -42,9 +47,10 @@
             }
         }, 1000);
 
-        // Stop timer if user clicks the link manually
+        // Handle click entirely in JS with no href present anywhere
         destLink.addEventListener("click", () => {
             clearInterval(timer);
+            window.location.replace(DESTINATION_URL);
         });
     </script>
 </body>

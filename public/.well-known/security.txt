@@ -1,0 +1,26 @@
+# ==============================================================================
+# MCFILES.NET — SECURITY & VULNERABILITY DISCLOSURE POLICY
+# ==============================================================================
+# Good-faith security vulnerability reports are welcome, subject to strict
+# compliance with our Security Research & Vulnerability Disclosure Policy
+# (https://mcfiles.net/terms#security-disclosure) and the rules below:
+#
+# - NO BUG BOUNTY: This is strictly a voluntary disclosure channel. We do not
+#   offer financial rewards, bounties, gift cards, or compensation of any kind.
+# - NO AUTOMATED SCANNERS OR LOW-IMPACT NITPICKS: Do not submit raw, unverified
+#   automated scanner outputs (e.g., Nessus, Nikto, Nuclei, WPScan) or
+#   informational/low-impact configuration findings (e.g., missing SPF/DMARC,
+#   TLS cipher preferences, clickjacking on static pages, or missing rate
+#   limits on non-sensitive endpoints).
+# - NO DISRUPTIVE TESTING: Do not perform Denial of Service (DoS/DDoS) attacks,
+#   bypass Cloudflare protections, spam endpoints, or access/modify user data.
+# - OUT OF SCOPE: Third-party platforms (including Google Drive, Google Docs,
+#   Cloudflare infrastructure, and external game servers) are strictly out of
+#   scope. Report vulnerabilities in those services directly to their vendors.
+# ==============================================================================
+
+Contact: mailto:support@mcfiles.net
+Expires: 2027-11-15T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://mcfiles.net/.well-known/security.txt
+Policy: https://mcfiles.net/terms#security-disclosure

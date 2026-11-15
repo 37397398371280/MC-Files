@@ -1,8 +1,7 @@
 {
-  "name": "mc-files",
-  "compatibility_date": "2026-11-13",
+  "name": "mcfiles",
+  "compatibility_date": "2026-11-14",
   "assets": {
-    "directory": ".",
-    "not_found_handling": "404-page"
+    "directory": "./public"
   }
 }

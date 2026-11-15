@@ -10,15 +10,15 @@
             font-family: sans-serif;
         }
         @media print {
-            .no-print {
-                display: none !important;
+            h1:first-child {
+                margin-top: 0;
             }
         }
     </style>
 </head>
 <body>
 
-<p class="no-print">
+<p id="print-nav">
     <a href="https://mcfiles.net">&larr; Back to mcfiles.net</a> &nbsp;|&nbsp; 
     <button type="button" onclick="window.print()">Print / Save as PDF</button>
 </p>
@@ -156,5 +156,25 @@
 <p>For questions regarding these terms, privacy practices, security vulnerability disclosures, link removal requests, or support inquiries, contact us at:</p>
 <p><strong>Email:</strong> <a href="mailto:support@mcfiles.net">support@mcfiles.net</a></p>
 
+<script>
+    (function () {
+        const nav = document.getElementById('print-nav');
+        if (!nav) return;
+
+        const placeholder = document.createComment('print-nav-placeholder');
+
+        window.addEventListener('beforeprint', function () {
+            if (nav.parentNode) {
+                nav.parentNode.replaceChild(placeholder, nav);
+            }
+        });
+
+        window.addEventListener('afterprint', function () {
+            if (placeholder.parentNode) {
+                placeholder.parentNode.replaceChild(nav, placeholder);
+            }
+        });
+    })();
+</script>
 </body>
 </html>

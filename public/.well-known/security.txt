@@ -4,7 +4,7 @@
 # Good-faith security vulnerability reports are welcome, subject to strict
 # compliance with our Security Research & Vulnerability Disclosure Policy
 # (https://mcfiles.net/terms#security-disclosure) and the rules below:
-#
+
 # - NO BUG BOUNTY: This is strictly a voluntary disclosure channel. We do not
 #   offer financial rewards, bounties, gift cards, or compensation of any kind.
 # - NO AUTOMATED SCANNERS OR LOW-IMPACT NITPICKS: Do not submit raw, unverified

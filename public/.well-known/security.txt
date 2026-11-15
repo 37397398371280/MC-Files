@@ -1,5 +1,5 @@
 # ==============================================================================
-# MCFILES.NET — SECURITY & VULNERABILITY DISCLOSURE POLICY
+# MCFILES.NET - SECURITY & VULNERABILITY DISCLOSURE POLICY
 # ==============================================================================
 # Good-faith security vulnerability reports are welcome, subject to strict
 # compliance with our Security Research & Vulnerability Disclosure Policy

@@ -25,8 +25,8 @@
 
 <h1>Terms of Use & Privacy Policy</h1>
 
-<p><strong>Document Version:</strong> v2.1.1<br>
-<strong>Effective Date:</strong> November 12, 2026<br>
+<p><strong>Document Version:</strong> v2.2.0<br>
+<strong>Effective Date:</strong> November 14, 2026<br>
 <strong>Website:</strong> <a href="https://mcfiles.net">https://mcfiles.net</a><br>
 <strong>Contact Email:</strong> <a href="mailto:support@mcfiles.net">support@mcfiles.net</a></p>
 
@@ -68,15 +68,26 @@
 <p>To process your request efficiently, your notice must include clear identification of the copyrighted work, the exact URL(s) or Google Drive link reference on our site, and your valid contact information. Removal requests lacking required verification or clear link identification will not be processed until sufficient details are provided.</p>
 
 <h3>6. Prohibited Conduct, Access Restrictions & IP Blocking</h3>
-<p>When using mcfiles.net, you agree not to:</p>
+<p>Except as expressly permitted under Section 7 (Security Research &amp; Vulnerability Disclosure), when using mcfiles.net, you agree not to:</p>
 <ul>
     <li>Attempt to bypass, disable, or interfere with security features, rate limits, Cloudflare protections, or access controls.</li>
-    <li>Use automated tools (crawlers, bots, scrapers) to disrupt website infrastructure or overload server resources.</li>
+    <li>Use automated tools (crawlers, bots, scrapers, or vulnerability scanners) to disrupt website infrastructure or overload server resources.</li>
     <li>Misrepresent your identity, developer status, or legal authority when submitting content removal requests or inquiries.</li>
 </ul>
 <p><strong>Right to Block & Ban IPs:</strong> We maintain absolute administrative discretion and reserve the right to block, ban, rate-limit, or restrict access to mcfiles.net for any IP address, network subnet, browser fingerprint, or user at any time and without prior notice, particularly to prevent abuse, security threats, malicious bot activity, or violations of these terms.</p>
 
-<h3>7. Limitation of Liability, Disclaimer of Warranties & Client Safety</h3>
+<h3 id="security-disclosure">7. Security Research & Vulnerability Disclosure</h3>
+<p>We welcome good-faith security research aimed at improving the safety and integrity of mcfiles.net. Security researchers who discover a valid vulnerability on web infrastructure directly owned and operated by mcfiles.net may report it privately via the contact details listed in our <code>/.well-known/security.txt</code> file (<a href="mailto:support@mcfiles.net">support@mcfiles.net</a>).</p>
+<ul>
+    <li><strong>Safe Harbor:</strong> Provided you comply strictly with every rule in this section, we will not initiate legal action or pursue law enforcement complaints against you for good-faith security research conducted on mcfiles.net.</li>
+    <li><strong>No Compensation or Bug Bounty:</strong> mcfiles.net operates strictly as a voluntary vulnerability disclosure channel. We do not offer or pay financial rewards, bug bounties, gift cards, or compensation of any kind for vulnerability reports.</li>
+    <li><strong>Prohibited Testing &amp; Abuse Prevention:</strong> Researchers must not perform Denial of Service (DoS/DDoS) attacks, volumetric stress testing, brute-force attacks, social engineering, phishing, physical attacks, or automated vulnerability scanning against mcfiles.net. Submissions consisting solely of raw, unverified automated scanner output or low-impact configuration nitpicks (such as missing DNS/email records, TLS cipher preferences, or clickjacking on static pages) will be disregarded.</li>
+    <li><strong>Data Privacy &amp; Non-Interference:</strong> You must not access, copy, modify, exfiltrate, or delete any administrative data or third-party communications. If you inadvertently encounter sensitive data, cease testing immediately and report the exposure to us without retaining copies.</li>
+    <li><strong>Out-of-Scope Services:</strong> Third-party platforms and infrastructure—including Cloudflare services, Google Drive, Google Docs, external file hosts, and third-party multiplayer relays—are strictly out of scope. Any vulnerabilities discovered on third-party platforms must be reported directly to the respective service provider.</li>
+    <li><strong>Coordinated Disclosure:</strong> You agree to report vulnerabilities privately to <a href="mailto:support@mcfiles.net">support@mcfiles.net</a> with clear reproduction steps and allow us a reasonable timeframe to investigate and remediate the issue before making any public disclosure.</li>
+</ul>
+
+<h3>8. Limitation of Liability, Disclaimer of Warranties & Client Safety</h3>
 <ul>
     <li><strong>DISCLAIMER OF WARRANTIES:</strong> ALL MATERIALS, LINKS, AND REDIRECTED PAGES ON MCFILES.NET ARE PROVIDED STRICTLY ON AN "AS IS" AND "AS AVAILABLE" BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, MCFILES.NET EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</li>
     <li><strong>Execution Risk & Security Disclaimers:</strong> We do not inspect, audit, or verify third-party client binaries, HTML packages, or scripts indexed on our platform. We are not responsible for browser errors, data loss, performance degradation, security exploits, malicious payload injections, token loggers, or keyloggers originating from third-party links or files (such as Google Drive uploads or external web hosts). You assume full, sole responsibility for executing client scripts or HTML files in your web browser environment.</li>
@@ -85,10 +96,10 @@
     <li><strong>Local Storage & Save Data Loss:</strong> Web client saves and singleplayer progress rely on local browser storage (such as <code>IndexedDB</code> and <code>LocalStorage</code>) hosted under the specific origin where you launch or run the client—not on mcfiles.net servers. We are not liable for lost game saves, corrupted worlds, or cleared data resulting from browser updates, cache clearing, system crashes, or device changes. Users are strongly advised to export regular backups of their singleplayer worlds.</li>
 </ul>
 
-<h3>8. Indemnification</h3>
+<h3>9. Indemnification</h3>
 <p>You agree to defend, indemnify, and hold harmless mcfiles.net and its operators from and against any claims, liabilities, damages, costs, losses, or expenses (including reasonable legal fees) arising out of or in any way connected with your access to or use of the website, reliance on indexed links, or violation of these Terms of Use.</p>
 
-<h3>9. Governing Law, Dispute Resolution & Class Action Waiver</h3>
+<h3>10. Governing Law, Dispute Resolution & Class Action Waiver</h3>
 <ul>
     <li><strong>Governing Law & Jurisdiction:</strong> These terms are governed by and construed in accordance with the laws of the State of Kansas, United States, without regard to conflict of law principles. Any legal action or proceeding arising out of or relating to these terms shall be brought exclusively in competent courts of jurisdiction located within Kansas, United States.</li>
     <li><strong>Class Action Waiver:</strong> YOU AGREE THAT ALL DISPUTES OR CLAIMS MUST BE BROUGHT IN YOUR INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS, COLLECTIVE, OR REPRESENTATIVE PROCEEDING.</li>
@@ -107,6 +118,7 @@
     <li>Browser type, device type, screen resolution, and operating system</li>
     <li>Referral URLs, HTTP request headers, and timestamp data</li>
     <li>Aggregate traffic metrics and page view analytics</li>
+    <li>Voluntary email communications, sender addresses, and technical reproduction details submitted when contacting <a href="mailto:support@mcfiles.net">support@mcfiles.net</a> (including security vulnerability reports under <code>/.well-known/security.txt</code>)</li>
 </ul>
 
 <h3>2. Cookies, Local Storage & Do Not Track Signals</h3>
@@ -117,13 +129,13 @@
 <p>mcfiles.net does not knowingly collect, solicit, or maintain personal information from children under the age of 13 without verifiable parental consent. If you are under the age of 13, please only access this website with parental permission and do not attempt to send any personal data to us. If we discover that personal information from a child under 13 has been collected without verifiable parental consent, we will promptly delete that information from our records.</p>
 
 <h3>4. How We Use Information & Data Retention</h3>
-<p>Data collected via our infrastructure and analytics providers is used strictly to:</p>
+<p>Data collected via our infrastructure, analytics providers, and support correspondence is used strictly to:</p>
 <ul>
     <li>Monitor site uptime, bandwidth consumption, and performance.</li>
-    <li>Maintain site security, mitigate malicious bot traffic, and prevent abuse.</li>
+    <li>Maintain site security, investigate vulnerability reports, mitigate malicious bot traffic, and prevent abuse.</li>
     <li>Improve navigation, link directory organization, and user experience.</li>
 </ul>
-<p><strong>Data Retention:</strong> Cloudflare security logs and automated server traffic records are retained only for the standard operational retention window necessary to analyze security threats and perform aggregate traffic analysis, after which they are purged or anonymized. We do not sell, rent, trade, or monetize direct user identity data.</p>
+<p><strong>Data Retention:</strong> Cloudflare security logs and automated server traffic records are retained only for the standard operational retention window necessary to analyze security threats and perform aggregate traffic analysis, after which they are purged or anonymized. Administrative emails and security disclosure reports are retained only as long as necessary to evaluate, remediate, and document the reported issue. We do not sell, rent, trade, or monetize direct user identity data.</p>
 
 <h3>5. User Privacy Rights (Regional Privacy Rights)</h3>
 <p>Depending on your jurisdiction, you may possess specific statutory privacy rights regarding your technical data, including:</p>
@@ -141,7 +153,7 @@
 <p>We maintain reasonable technical and organizational security controls designed to protect website routing and technical logs. In the event of a security breach affecting any system maintaining personal communication records, we will post a disclosure on our website or provide notice in accordance with legal requirements.</p>
 
 <h3>8. Contact Information & Support</h3>
-<p>For questions regarding these terms, privacy practices, link removal requests, or support inquiries, contact us at:</p>
+<p>For questions regarding these terms, privacy practices, security vulnerability disclosures, link removal requests, or support inquiries, contact us at:</p>
 <p><strong>Email:</strong> <a href="mailto:support@mcfiles.net">support@mcfiles.net</a></p>
 
 </body>

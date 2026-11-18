@@ -14,9 +14,9 @@
 #   limits on non-sensitive endpoints).
 # - NO DISRUPTIVE TESTING: Do not perform Denial of Service (DoS/DDoS) attacks,
 #   bypass Cloudflare protections, spam endpoints, or access/modify user data.
-# - OUT OF SCOPE: Third-party platforms (including Google Drive, Google Docs,
-#   Cloudflare infrastructure, and external game servers) are strictly out of
-#   scope. Report vulnerabilities in those services directly to their vendors.
+# - OUT OF SCOPE: Third-party platforms and infrastructure—including Google Drive, 
+#   Google Docs, Cloudflare infrastructure, and external game servers—are strictly 
+#   out of scope. Report vulnerabilities in those services directly to their vendors.
 # ==============================================================================
 
 Contact: mailto:support@mcfiles.net

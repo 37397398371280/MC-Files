@@ -6,6 +6,9 @@
     <meta name="description" content="The Main Page">
     <title>Redirecting... - mcfiles.net</title>
     <link rel="icon" href="data:,">
+    <noscript>
+        <meta http-equiv="refresh" content="5;url=https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">
+    </noscript>
     <style>
         body {
             font-family: sans-serif;
@@ -14,42 +17,52 @@
 </head>
 <body>
     <main>
-    <h1>Redirecting...</h1>
-    <p id="status-text">You will be redirected in <span id="countdown">5</span> seconds.</p>
-    <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
+        <h1>Redirecting...</h1>
+        <p id="status-text" aria-live="polite" aria-atomic="true">You will be redirected in <span id="countdown">5</span> seconds.</p>
+        <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
     </main>
     
     <hr>
     <p><a href="terms.html">Terms of Use & Privacy Policy</a></p>
 
     <script>
-        const DESTINATION_URL = "https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing";
-        
         const destLink = document.getElementById("dest-link");
         const countdownEl = document.getElementById("countdown");
         const statusText = document.getElementById("status-text");
 
-        destLink.href = DESTINATION_URL;
+        const DURATION_MS = 5000;
+        const endTime = Date.now() + DURATION_MS;
 
-        let secondsLeft = 5;
+        function updateTimer() {
+            const remainingMs = endTime - Date.now();
+            const secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
 
-        const timer = setInterval(() => {
-            secondsLeft--;
             if (countdownEl) {
                 countdownEl.textContent = secondsLeft;
             }
-            if (secondsLeft <= 0) {
-                clearInterval(timer);
-                window.location.replace(DESTINATION_URL);
-            }
-        }, 1000);
 
-        destLink.addEventListener("click", () => {
-            clearInterval(timer);
-            if (statusText) {
-                statusText.textContent = "Redirecting now...";
+            if (remainingMs <= 0) {
+                clearInterval(timer);
+                if (statusText) {
+                    statusText.textContent = "Redirecting now...";
+                }
+                if (destLink) {
+                    window.location.replace(destLink.href);
+                }
             }
-        });
+        }
+
+        // Poll every 250ms so UI catches up quickly after tab throttling
+        const timer = setInterval(updateTimer, 250);
+
+        if (destLink) {
+            destLink.addEventListener("click", () => {
+                clearInterval(timer);
+                if (statusText) {
+                    statusText.textContent = "Redirecting now...";
+                }
+            });
+        }
     </script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The Main Page">
-    <title>Redirecting... - mcfiles.net</title>
+    <meta name="description" content="The Main Redirect Page">
+    <title>Eaglercraft Client List</title>
     <link rel="icon" href="data:,">
     <noscript>
         <meta http-equiv="refresh" content="5;url=https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">
@@ -17,8 +17,8 @@
 </head>
 <body>
     <main>
-        <h1>Redirecting...</h1>
-        <p id="status-text" aria-live="polite" aria-atomic="true">You will be redirected in <span id="countdown">5</span> seconds.</p>
+        <h1>Redirecting to Eaglercraft Client List...</h1>
+        <p id="status-text" aria-live="polite" aria-atomic="true">You will be redirected to Eaglercraft Client List in <span id="countdown">5</span> seconds.</p>
         <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
     </main>
     
@@ -44,7 +44,7 @@
             if (remainingMs <= 0) {
                 clearInterval(timer);
                 if (statusText) {
-                    statusText.textContent = "Redirecting now...";
+                    statusText.textContent = "Redirecting to Eaglercraft Client List now...";
                 }
                 if (destLink) {
                     window.location.replace(destLink.href);
@@ -58,7 +58,7 @@
             destLink.addEventListener("click", () => {
                 clearInterval(timer);
                 if (statusText) {
-                    statusText.textContent = "Redirecting now...";
+                    statusText.textContent = "Redirecting to Eaglercraft Client List now...";
                 }
             });
         }

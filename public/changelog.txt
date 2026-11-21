@@ -1,5 +1,5 @@
-V2 Changes (174 Commits)
+V2 Changes (175 Commits)
 - Pages & Routing: Consolidated subdomains onto the main domain (_redirects), updated core pages (index, email, note), added new pages (instant, terms, 404, mru, html, html-special, addons, zip-files, launchers), and added sitemap.xml, sitemap.html, and changelog.txt.
 - Security & DNS: Enabled Always HTTPS & HSTS, fixed DNSSEC, added 2 CAA records, and published security.txt & pgp-key.txt.
 - Email Auth: Fixed SPF & DKIM records, and added DMARC & mta-sts.txt.
-- Crawlers & Policy: Updated robots.txt, swapped the bot blocklist for 10,000 bad IPs, and removed ads.txt before any ads were ever shown so the site stays completely ad-free.
+- Crawlers & Policy: Updated robots.txt, swapped the bot blocklist to a 10,000 bad IPs blocklist, and removed ads.txt before any ads were ever shown so the site stays completely ad-free.

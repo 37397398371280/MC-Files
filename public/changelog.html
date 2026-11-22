@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eaglercraft Client List Changelog">
+    <title>Changelog - Eaglercraft Client List</title>
+    <link rel="icon" href="data:,">
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Changelog</h1>
+        <div id="changelog-content" aria-live="polite">
+            <p>Loading changelog...</p>
+        </div>
+    </main>
+    <footer>
+        <hr>
+        <p><a href="/">Back to Home</a> | <a href="/terms">Terms of Use & Privacy Policy</a></p>
+    </footer>
+
+    <script>
+        const contentEl = document.getElementById("changelog-content");
+
+        function escapeHTML(str) {
+            return str.replace(/[&<>'"]/g, (tag) => ({
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                "'": "&#39;",
+                '"': "&quot;"
+            }[tag]));
+        }
+
+        function renderChangelog(text) {
+            const lines = text.split(/\r?\n/);
+            let html = "";
+            let inList = false;
+
+            for (const rawLine of lines) {
+                const line = rawLine.trim();
+
+                if (!line) {
+                    if (inList) {
+                        html += "</ul>";
+                        inList = false;
+                    }
+                    continue;
+                }
+
+                if (line.startsWith("## ")) {
+                    if (inList) {
+                        html += "</ul>";
+                        inList = false;
+                    }
+                    html += `<h2>${escapeHTML(line.slice(3))}</h2>`;
+                } else if (line.startsWith("- ") || line.startsWith("* ")) {
+                    if (!inList) {
+                        html += "<ul>";
+                        inList = true;
+                    }
+                    html += `<li>${escapeHTML(line.slice(2))}</li>`;
+                } else {
+                    if (inList) {
+                        html += "</ul>";
+                        inList = false;
+                    }
+                    html += `<p>${escapeHTML(line)}</p>`;
+                }
+            }
+
+            if (inList) {
+                html += "</ul>";
+            }
+
+            return html || "<p>No changelog entries found.</p>";
+        }
+
+        fetch("changelog.txt")
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+                return response.text();
+            })
+            .then((text) => {
+                if (contentEl) {
+                    contentEl.innerHTML = renderChangelog(text);
+                }
+            })
+            .catch(() => {
+                if (contentEl) {
+                    contentEl.innerHTML = "<p>Failed to load changelog.txt.</p>";
+                }
+            });
+    </script>
+</body>
+</html>

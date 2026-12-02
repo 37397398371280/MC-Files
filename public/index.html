@@ -7,21 +7,18 @@
     <title>Eaglercraft Client List</title>
     <link rel="canonical" href="https://mcfiles.net" />
     <link rel="icon" href="data:,">
-    <link rel="preconnect" href="https://google.com">
     <noscript>
-        <meta http-equiv="refresh" content="5;url=https://google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">
+        <meta http-equiv="refresh" content="5;url=https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">
     </noscript>
     <style>
-        body {
-            font-family: sans-serif;
-        }
+        body{font-family:sans-serif}
     </style>
 </head>
 <body>
     <main>
         <h1>Redirecting to Eaglercraft Client List...</h1>
         <p id="status-text" aria-live="polite" aria-atomic="true">You will be redirected to Eaglercraft Client List in <span id="countdown">5</span> seconds.</p>
-        <p><a id="dest-link" href="https://google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
+        <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
     </main>
     <footer>
         <hr>
@@ -29,46 +26,7 @@
     </footer>
 
     <script>
-        window.addEventListener("load", () => {
-            setTimeout(() => {
-                const destLink = document.getElementById("dest-link");
-                const countdownEl = document.getElementById("countdown");
-                const statusText = document.getElementById("status-text");
-
-                const DURATION_MS = 5000;
-                const endTime = Date.now() + DURATION_MS;
-
-                function updateTimer() {
-                    const remainingMs = endTime - Date.now();
-                    const secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
-
-                    if (countdownEl) {
-                        countdownEl.textContent = secondsLeft;
-                    }
-
-                    if (remainingMs <= 0) {
-                        clearInterval(timer);
-                        if (statusText) {
-                            statusText.textContent = "Redirecting to Eaglercraft Client List now...";
-                        }
-                        if (destLink) {
-                            window.location.replace(destLink.href);
-                        }
-                    }
-                }
-
-                const timer = setInterval(updateTimer, 250);
-
-                if (destLink) {
-                    destLink.addEventListener("click", () => {
-                        clearInterval(timer);
-                        if (statusText) {
-                            statusText.textContent = "Redirecting to Eaglercraft Client List now...";
-                        }
-                    });
-                }
-            }, 50);
-        });
+        const t=document.getElementById("dest-link"),e=document.getElementById("countdown"),n=document.getElementById("status-text"),o=Date.now()+5e3;const c=setInterval(function(){const a=o-Date.now(),l=Math.max(0,Math.ceil(a/1e3));e&&(e.textContent=l),a<=0&&(clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now..."),t&&window.location.replace(t.href))},250);t&&t.addEventListener("click",()=>{clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now...")});
     </script>
 </body>
 </html>

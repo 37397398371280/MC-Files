@@ -26,7 +26,7 @@
     </footer>
 
     <script>
-        var destLink=document.getElementById("dest-link"),countdownEl=document.getElementById("countdown"),statusText=document.getElementById("status-text"),DURATION_MS=5e3,endTime=(new Date).getTime()+DURATION_MS;function setText(e,t){e&&("undefined"!=typeof e.textContent?e.textContent=t:e.innerText=t)}function updateTimer(){var e=endTime-(new Date).getTime(),t=Math.max(0,Math.ceil(e/1e3));setText(countdownEl,t),e<=0&&(clearInterval(timer),setText(statusText,"Redirecting to Eaglercraft Client List now..."),destLink)&&window.location.replace(destLink.href)}var handleClick,timer=setInterval(updateTimer,250);destLink&&(handleClick=function(){clearInterval(timer),setText(statusText,"Redirecting to Eaglercraft Client List now...")},destLink.addEventListener?destLink.addEventListener("click",handleClick,!1):destLink.attachEvent?destLink.attachEvent("onclick",handleClick):destLink.onclick=handleClick);
+        const t=document.getElementById("dest-link"),e=document.getElementById("countdown"),n=document.getElementById("status-text"),o=Date.now()+5e3;const c=setInterval(function(){const a=o-Date.now(),l=Math.max(0,Math.ceil(a/1e3));e&&(e.textContent=l),a<=0&&(clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now..."),t&&window.location.replace(t.href))},250);t&&t.addEventListener("click",()=>{clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now...")});
     </script>
 </body>
 </html>

@@ -26,7 +26,7 @@
     </footer>
 
     <script>
-      var destLink=document.getElementById("dest-link"),countdownEl=document.getElementById("countdown"),statusText=document.getElementById("status-text"),DURATION_MS=5e3,endTime=(new Date).getTime()+DURATION_MS;function setText(e,t){e&&("undefined"!=typeof e.textContent?e.textContent=t:e.innerText=t)}function updateTimer(){var e=endTime-(new Date).getTime(),t=Math.max(0,Math.ceil(e/1e3));setText(countdownEl,t),e<=0&&(clearInterval(timer),setText(statusText,"Redirecting to Eaglercraft Client List now..."),destLink)&&window.location.replace(destLink.href)}var handleClick,timer=setInterval(updateTimer,250);destLink&&(handleClick=function(){clearInterval(timer),setText(statusText,"Redirecting to Eaglercraft Client List now...")},destLink.addEventListener?destLink.addEventListener("click",handleClick,!1):destLink.attachEvent?destLink.attachEvent("onclick",handleClick):destLink.onclick=handleClick);
+        !function(t,n){function e(){this._listeners={}}e.prototype.on=function(t,e){return this._listeners[t]||(this._listeners[t]=[]),this._listeners[t].push(e),this};var i="standard-theme",r="es3-widget-container";e.prototype.emit=function(t,e){var n,i=this._listeners[t];if(!i)return!1;for(n=0;n<i.length;n++)i[n].call(this,e);return!0};t.LegacyWidget={EventEmitter:e,createBanner:function(t,e){t=n.getElementById(t),e=e||i,t&&(t.className=r,t.innerHTML="<strong>"+e+"</strong>")}}}(window,document);
     </script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-V2.1 Changes (86 Commits)
+V2.1 Changes (88 Commits)
 
 Security & Transport
 - Added the website to the HSTS preload list.
@@ -6,6 +6,7 @@ Security & Transport
 - Updated security.txt.
 
 Routing, Performance & Compatibility
+- Enabled Cloudflare Smart Tiered Cache to improve cache hit ratios and reduce origin requests.
 - Configured a custom compression order (Zstandard, Brotli, Gzip, None) instead of default Cloudflare compression, falling back to the next supported option if an earlier one is not supported or fails.
 - Configured automatic redirects from www to the root domain to align with canonical tags.
 - Compressed all HTML files.

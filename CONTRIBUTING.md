@@ -1,15 +1,22 @@
 # Contributing to `mcfiles.net`
 
-Contributions, bug reports, and suggestions are welcome! Before opening an Issue or Pull Request, please review these quick guidelines.
+We appreciate suggestions, bug reports, and Pull Requests, though **not all submissions will be accepted**. All contributions are reviewed at our sole discretion, and we require clear proof and verification before merging any changes.
+
+## Review & Evidence Requirements
+Before opening a Pull Request or Issue, please be prepared to provide:
+- **Clear Explanation:** What you changed, why it is needed, and how it improves `mcfiles.net`.
+- **Proof & Verification:** Screenshots, reproduction steps, working test results, or verifiable source links showing the change works safely and accurately.
+- **Additional Information Upon Request:** We may ask for extra evidence, clarification, or modifications before deciding whether to accept or close a submission.
+- **Right to Decline:** Opening an Issue or Pull Request does not guarantee acceptance. We reserve the right to reject, close, or modify any contribution at any time without obligation.
 
 ## Getting Started
 1. Fork the repository and create a branch for your changes.
-2. Keep changes focused on static site pages, navigation/directory updates, or documentation in this repository.
-3. Make sure your Pull Request has a clear description of what changed and why.
+2. Keep Pull Requests focused on specific, verifiable changes.
+3. Include your proof, screenshots, or testing steps directly in the Pull Request description.
 
-## Guidelines & Reminders
-- **No Official or Pirated Game Files:** Do not submit or commit official Minecraft game files, proprietary source code, or copyrighted assets owned by Mojang Studios or Microsoft Corporation.
-- **Third-Party Links & Resources:** `mcfiles.net` does not claim ownership over third-party client builds, forks, or externally hosted files (such as on Google Drive or Google Docs), and does not guarantee external links remain active or unmodified.
-- **Security Issues:** Do **not** report security vulnerabilities in public Issues or Pull Requests. Email `support@mcfiles.net` privately instead.
-- **Takedown or Link Removal Requests:** If you are a copyright holder, developer, or authorized agent requesting removal of a link or reference, contact `support@mcfiles.net` with clear identification of the work, the exact URL/reference, and valid contact details.
-- **Terms & Privacy:** By interacting with `mcfiles.net` or contributing to this repository, you agree to follow the `mcfiles.net` Terms of Use & Privacy Policy. Interactions on GitHub are also governed by GitHub's Terms of Service and Privacy Statement.
+## Rules & Policies
+- **No Official or Copyrighted Game Assets:** Do not submit official Minecraft game files, proprietary source code, or copyrighted assets owned by Mojang Studios or Microsoft Corporation.
+- **Third-Party Links & Resources:** Any suggested external links or utilities must come from verifiable sources. `mcfiles.net` reserves the right to remove or decline any link at our discretion.
+- **Security Issues:** Do **not** report security vulnerabilities in public Issues or Pull Requests. Report them privately to `support@mcfiles.net` (see `SECURITY.md`).
+- **Takedown or Link Removal Requests:** Copyright holders or developers requesting link removal should contact `support@mcfiles.net` with required verification details.
+- **Terms & Privacy:** Contributions and usage are subject to the [mcfiles.net Terms of Use & Privacy Policy](https://mcfiles.net/terms) as well as GitHub's Terms of Service and Privacy Statement.

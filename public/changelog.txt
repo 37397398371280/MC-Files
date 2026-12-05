@@ -4,7 +4,7 @@ Upcoming: V2.1.1 releasing December 5, 2026.
 
 ---
 
-V2.1 Changes (84 Commits)
+V2.1 Changes (88 Commits)
 
 Security & Transport
 - Added the website to the HSTS preload list.

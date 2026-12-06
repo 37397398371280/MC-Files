@@ -56,50 +56,7 @@
     </footer>
     
     <script>
-    const destLink = document.getElementById("dest-link");
-    const countdownEl = document.getElementById("countdown");
-    const statusText = document.getElementById("status-text");
-
-    const DURATION_MS = 5000;
-    const endTime = Date.now() + DURATION_MS;
-
-    function cancelRedirect(message) {
-        clearInterval(timer);
-        if (statusText && message) {
-            statusText.textContent = message;
-        }
-    }
-
-    function updateTimer() {
-        const remainingMs = endTime - Date.now();
-        const secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
-
-        if (countdownEl) {
-            countdownEl.textContent = secondsLeft;
-        }
-
-        if (remainingMs <= 0) {
-            cancelRedirect("Redirecting to Eaglercraft Client List now...");
-            if (destLink) {
-                window.location.replace(destLink.href);
-            }
-        }
-    }
-
-    const timer = setInterval(updateTimer, 250);
-
-    if (destLink) {
-        destLink.addEventListener("click", () => {
-            cancelRedirect("Redirecting to Eaglercraft Client List now...");
-        });
-    }
-
-    const footerLinks = document.querySelectorAll("footer nav a");
-    footerLinks.forEach((link) => {
-        link.addEventListener("click", () => {
-            cancelRedirect("Redirect cancelled. Opening selected page...");
-        });
-    });
-</script>
+        const e=document.getElementById("dest-link"),t=document.getElementById("countdown"),n=document.getElementById("status-text"),c=Date.now()+5e3;function o(e){clearInterval(a),n&&e&&(n.textContent=e)}const a=setInterval(function(){const n=c-Date.now(),a=Math.max(0,Math.ceil(n/1e3));t&&(t.textContent=a),n<=0&&(o("Redirecting to Eaglercraft Client List now..."),e&&window.location.replace(e.href))},250);e&&e.addEventListener("click",()=>{o("Redirecting to Eaglercraft Client List now...")});document.querySelectorAll("footer nav a").forEach(e=>{e.addEventListener("click",()=>{o("Redirect cancelled. Opening selected page...")})});
+    </script>
 </body>
 </html>

@@ -12,6 +12,7 @@ A link index, resource directory, and redirect portal for web client utilities a
 - `wrangler.jsonc` — Cloudflare deployment configuration.
 - `CONTRIBUTING.md` — Contribution rules, proof/evidence requirements, and review standards.
 - `SECURITY.md` — Vulnerability reporting guidelines, safe harbor rules, and out-of-scope services.
+- `LICENSE` — Copyright and ownership notice for repository files.
 
 ## Disclaimers & Client Safety
 - **Non-Affiliation & No Official Assets:** `mcfiles.net` is not affiliated with, endorsed by, or connected to Mojang Studios, Microsoft Corporation, LAX1DUDE, or community fork maintainers. Neither this repository nor our linked Google Docs/Drive resources host or distribute official Minecraft game files, proprietary source code, or copyrighted assets.
@@ -23,3 +24,6 @@ A link index, resource directory, and redirect portal for web client utilities a
 - **Terms & Privacy:** Use of `mcfiles.net` is governed by the [mcfiles.net Terms of Use & Privacy Policy](https://mcfiles.net/terms) (governing law: State of Kansas, United States) as well as the terms of third-party providers (Cloudflare, GitHub, Google Docs, and Google Drive).
 - **Support & Takedown Requests:** Copyright holders, developers, or users with inquiries or link removal requests can contact `support@mcfiles.net` with valid verification and exact URLs.
 - **Security Vulnerabilities:** Do **not** post security issues in public Issues or Pull Requests—report them privately to `support@mcfiles.net` (`/.well-known/security.txt`) in accordance with [SECURITY.md](SECURITY.md) (voluntary disclosure only; no bug bounties).
+
+## Copyright & Ownership
+Copyright © 2026 `mcfiles.net`. All rights reserved. Viewing and forking this repository on GitHub solely to inspect the code or submit Issues and Pull Requests is permitted under GitHub's Terms of Service; copying, hosting, redistributing, or republishing the website source code, layout, or documentation elsewhere without explicit permission is prohibited. Third-party client builds linked from the site remain the property of their respective developers.

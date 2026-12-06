@@ -33,7 +33,7 @@
       }
     </script>
     <style>
-        body{font-family:sans-serif}
+        body{font-family:sans-serif;margin:16px;line-height:1.5}footer nav p{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}footer nav a{white-space:nowrap}
     </style>
 </head>
 <body>
@@ -43,16 +43,20 @@
         <p><a id="dest-link" href="https://docs.google.com/document/d/1lMB-HAESKTE01MSHVDyEs4aE0I20O1Pk2_n7zYoKZ7s/edit?usp=sharing">Click here if you are not redirected automatically.</a></p>
     </main>
     <footer>
-        <hr>
-        <nav aria-label="Site links">
-            <p>
-                <a href="/sitemap">The Sitemap</a> |
-                <a href="/html">HTML Archive</a> |
-                <a href="/changelog">The Changelog</a> |
-                <a href="/ghr">GH Repository</a> |
-                <a href="/terms">Terms of Use & Privacy Policy</a>
-            </p>
-        </nav>
+    <hr>
+    <nav aria-label="Site links">
+        <p>
+            <a href="/sitemap">The Sitemap</a>
+            <span aria-hidden="true">|</span>
+            <a href="/html">HTML Archive</a>
+            <span aria-hidden="true">|</span>
+            <a href="/changelog">The Changelog</a>
+            <span aria-hidden="true">|</span>
+            <a href="/ghr">GH Repository</a>
+            <span aria-hidden="true">|</span>
+            <a href="/terms">Terms of Use &amp; Privacy Policy</a>
+        </p>
+    </nav>
     </footer>
 
     <script>

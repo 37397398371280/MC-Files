@@ -1,4 +1,4 @@
-Upcoming: V2.1.1 releasing December 5, 2026, at 9:30 PM CST.
+Upcoming: V2.1.1 releasing December 6, 2026, at 2:30 PM CST.
 - Adding new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).
 - Potentially adding new hyperlinks to note.html.
 - Updating robots.txt, security.txt, and sitemap.xml.

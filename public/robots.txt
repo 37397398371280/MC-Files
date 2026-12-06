@@ -6,8 +6,8 @@
 
 ### Version Information #
 ###################################################
-### Version: V4.2026.12.6288
-### Updated: Sat Dec  5 10:10:52 UTC 2026
+### Version: V4.2026.12.6289
+### Updated: Sun Dec  6 22:05:16 UTC 2026
 ### Bad Bot Count: 699
 ###################################################
 ### Version Information ##
@@ -1221,8 +1221,6 @@ Disallow:/
 User-agent: allenai\.org
 Disallow:/
 User-agent: anthropic-ai
-Disallow:/
-User-agent: archive.org_bot
 Disallow:/
 User-agent: aria2
 Disallow:/

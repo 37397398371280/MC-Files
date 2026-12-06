@@ -8,7 +8,7 @@ If you discover a valid security vulnerability on web infrastructure directly ow
 - **Email:** `support@mcfiles.net`
 - **Security Info:** `/.well-known/security.txt`
 
-Include clear reproduction steps and allow a reasonable timeframe to investigate and remediate the issue before making any public disclosure, in accordance with the `mcfiles.net` Terms of Use (`v2.2.2`).
+Include clear reproduction steps and allow a reasonable timeframe to investigate and remediate the issue before making any public disclosure, in accordance with the [mcfiles.net Terms of Use & Privacy Policy](https://mcfiles.net/terms).
 
 ## Rules & Scope
 - **Out of Scope:** Third-party platforms and services—including GitHub, Cloudflare, Google Drive, Google Docs, external hosts, and third-party multiplayer relays—are out of scope and should be reported to their respective providers.

@@ -47,74 +47,7 @@
     </footer>
 
     <script>
-    var destLink = document.getElementById("dest-link");
-    var countdownEl = document.getElementById("countdown");
-    var statusText = document.getElementById("status-text");
-
-    var DURATION_MS = 5000;
-    var endTime = new Date().getTime() + DURATION_MS;
-
-    function setText(el, text) {
-        if (!el) {
-            return;
-        }
-        if (typeof el.textContent !== "undefined") {
-            el.textContent = text;
-        } else {
-            el.innerText = text;
-        }
-    }
-
-    function cancelRedirect(message) {
-        clearInterval(timer);
-        if (message) {
-            setText(statusText, message);
-        }
-    }
-
-    function addClickEvent(el, handler) {
-        if (!el) {
-            return;
-        }
-        if (el.addEventListener) {
-            el.addEventListener("click", handler, false);
-        } else if (el.attachEvent) {
-            el.attachEvent("onclick", handler);
-        } else {
-            el.onclick = handler;
-        }
-    }
-
-    function updateTimer() {
-        var remainingMs = endTime - new Date().getTime();
-        var secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
-
-        setText(countdownEl, secondsLeft);
-
-        if (remainingMs <= 0) {
-            cancelRedirect("Redirecting to Eaglercraft Client List now...");
-            if (destLink) {
-                window.location.replace(destLink.href);
-            }
-        }
-    }
-
-    var timer = setInterval(updateTimer, 250);
-
-    addClickEvent(destLink, function () {
-        cancelRedirect("Redirecting to Eaglercraft Client List now...");
-    });
-
-    var footerNavs = document.getElementsByTagName("footer");
-    if (footerNavs && footerNavs.length > 0) {
-        var footerLinks = footerNavs[0].getElementsByTagName("a");
-        var i;
-        for (i = 0; i < footerLinks.length; i++) {
-            addClickEvent(footerLinks[i], function () {
-                cancelRedirect("Redirect cancelled. Opening selected page...");
-            });
-        }
-    }
+        var destLink=document.getElementById("dest-link"),countdownEl=document.getElementById("countdown"),statusText=document.getElementById("status-text"),DURATION_MS=5e3,endTime=(new Date).getTime()+DURATION_MS;function setText(e,t){e&&("undefined"!=typeof e.textContent?e.textContent=t:e.innerText=t)}function cancelRedirect(e){clearInterval(timer),e&&setText(statusText,e)}function addClickEvent(e,t){e&&(e.addEventListener?e.addEventListener("click",t,!1):e.attachEvent?e.attachEvent("onclick",t):e.onclick=t)}function updateTimer(){var e=endTime-(new Date).getTime(),t=Math.max(0,Math.ceil(e/1e3));setText(countdownEl,t),e<=0&&(cancelRedirect("Redirecting to Eaglercraft Client List now..."),destLink)&&window.location.replace(destLink.href)}var timer=setInterval(updateTimer,250),footerNavs=(addClickEvent(destLink,function(){cancelRedirect("Redirecting to Eaglercraft Client List now...")}),document.getElementsByTagName("footer"));if(footerNavs&&0<footerNavs.length)for(var footerLinks=footerNavs[0].getElementsByTagName("a"),i=0;i<footerLinks.length;i++)addClickEvent(footerLinks[i],function(){cancelRedirect("Redirect cancelled. Opening selected page...")});
     </script>
 </body>
 </html>

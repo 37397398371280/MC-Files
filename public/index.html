@@ -33,7 +33,7 @@
       }
     </script>
     <style>
-        body{font-family:sans-serif;margin:16px;line-height:1.5}footer nav p{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}footer nav a{white-space:nowrap}
+        body{font-family:sans-serif;margin:16px;line-height:1.5}footer nav p{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}footer nav a{white-space:nowrap}
     </style>
 </head>
 <body>
@@ -47,18 +47,14 @@
     <nav aria-label="Site links">
         <p>
             <a href="/sitemap">The Sitemap</a>
-            <span aria-hidden="true">|</span>
             <a href="/html">HTML Archive</a>
-            <span aria-hidden="true">|</span>
             <a href="/changelog">The Changelog</a>
-            <span aria-hidden="true">|</span>
             <a href="/ghr">GH Repository</a>
-            <span aria-hidden="true">|</span>
             <a href="/terms">Terms of Use &amp; Privacy Policy</a>
         </p>
     </nav>
     </footer>
-
+    
     <script>
         const t=document.getElementById("dest-link"),e=document.getElementById("countdown"),n=document.getElementById("status-text"),o=Date.now()+5e3;const c=setInterval(function(){const a=o-Date.now(),l=Math.max(0,Math.ceil(a/1e3));e&&(e.textContent=l),a<=0&&(clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now..."),t&&window.location.replace(t.href))},250);t&&t.addEventListener("click",()=>{clearInterval(c),n&&(n.textContent="Redirecting to Eaglercraft Client List now...")});
     </script>

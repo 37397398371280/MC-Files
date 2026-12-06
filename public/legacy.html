@@ -47,7 +47,74 @@
     </footer>
 
     <script>
-        !function(t,n){function e(){this._listeners={}}e.prototype.on=function(t,e){return this._listeners[t]||(this._listeners[t]=[]),this._listeners[t].push(e),this};var i="standard-theme",r="es3-widget-container";e.prototype.emit=function(t,e){var n,i=this._listeners[t];if(!i)return!1;for(n=0;n<i.length;n++)i[n].call(this,e);return!0};t.LegacyWidget={EventEmitter:e,createBanner:function(t,e){t=n.getElementById(t),e=e||i,t&&(t.className=r,t.innerHTML="<strong>"+e+"</strong>")}}}(window,document);
+    var destLink = document.getElementById("dest-link");
+    var countdownEl = document.getElementById("countdown");
+    var statusText = document.getElementById("status-text");
+
+    var DURATION_MS = 5000;
+    var endTime = new Date().getTime() + DURATION_MS;
+
+    function setText(el, text) {
+        if (!el) {
+            return;
+        }
+        if (typeof el.textContent !== "undefined") {
+            el.textContent = text;
+        } else {
+            el.innerText = text;
+        }
+    }
+
+    function cancelRedirect(message) {
+        clearInterval(timer);
+        if (message) {
+            setText(statusText, message);
+        }
+    }
+
+    function addClickEvent(el, handler) {
+        if (!el) {
+            return;
+        }
+        if (el.addEventListener) {
+            el.addEventListener("click", handler, false);
+        } else if (el.attachEvent) {
+            el.attachEvent("onclick", handler);
+        } else {
+            el.onclick = handler;
+        }
+    }
+
+    function updateTimer() {
+        var remainingMs = endTime - new Date().getTime();
+        var secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
+
+        setText(countdownEl, secondsLeft);
+
+        if (remainingMs <= 0) {
+            cancelRedirect("Redirecting to Eaglercraft Client List now...");
+            if (destLink) {
+                window.location.replace(destLink.href);
+            }
+        }
+    }
+
+    var timer = setInterval(updateTimer, 250);
+
+    addClickEvent(destLink, function () {
+        cancelRedirect("Redirecting to Eaglercraft Client List now...");
+    });
+
+    var footerNavs = document.getElementsByTagName("footer");
+    if (footerNavs && footerNavs.length > 0) {
+        var footerLinks = footerNavs[0].getElementsByTagName("a");
+        var i;
+        for (i = 0; i < footerLinks.length; i++) {
+            addClickEvent(footerLinks[i], function () {
+                cancelRedirect("Redirect cancelled. Opening selected page...");
+            });
+        }
+    }
     </script>
 </body>
 </html>

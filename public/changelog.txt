@@ -1,7 +1,15 @@
-Upcoming: V2.1.1 releasing December 6, 2026, at 2:30 PM CST.
-- Adding new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).
-- Potentially adding new hyperlinks to note.html.
-- Updating robots.txt, security.txt, and sitemap.xml.
+V2.1.1 Changes (64 Commits)
+
+Navigation, Pages & Scripting
+- Added new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).
+- Updated the JavaScript to cancel the automatic redirect when a user clicks any of the new hyperlinks, and fixed it so it also works for the Terms of Use and Privacy Policy link.
+- Added ghr.html to instantly redirect visitors to the GitHub repository.
+
+Legal & Policy
+- Updated the Terms of Use and Privacy Policy to v2.2.2.
+
+SEO, Security & Crawling
+- Updated robots.txt, security.txt, sitemap.xml, and sitemap.html.
 
 ---
 

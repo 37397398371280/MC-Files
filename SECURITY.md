@@ -6,6 +6,7 @@
 If you discover a valid security vulnerability on web infrastructure directly owned and operated by `mcfiles.net`, report it privately via email:
 
 - **Email:** `support@mcfiles.net`
+- **PGP Key:** `[Paste fingerprint or link to public key, e.g., https://mcfiles.net/.well-known/pgp-key.asc]`
 - **Security Info:** `/.well-known/security.txt`
 
 Include clear reproduction steps and allow a reasonable timeframe to investigate and remediate the issue before making any public disclosure, in accordance with the [mcfiles.net Terms of Use](https://mcfiles.net/terms).

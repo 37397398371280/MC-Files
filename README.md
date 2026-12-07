@@ -1,9 +1,9 @@
 # mcfiles.net
 
-A link index, resource directory, and redirect portal for web client utilities and documentation—featuring an Eaglercraft client list maintained in Google Docs and build archives hosted on Google Drive.
+A link index, resource directory, and portal site for web client utilities and documentation—featuring an Eaglercraft client list maintained in Google Docs and build archives hosted on Google Drive.
 
 ## Architecture & How It Works
-- **Frontend & Redirects (`public/`):** Static website pages, navigational directories, redirect links, and the [Terms of Use & Privacy Policy](https://mcfiles.net/terms) (`/terms`), routed and protected via Cloudflare (`wrangler.jsonc`).
+- **Frontend & Navigation (`public/`):** Static website pages, navigational directories, indexed links, and the [Terms of Use & Privacy Policy](https://mcfiles.net/terms) (`/terms`), routed and protected via Cloudflare (`wrangler.jsonc`).
 - **Client List & Reference Docs (Google Docs):** The Eaglercraft client list, categories, and reference documentation are maintained in Google Docs and indexed on the site.
 - **Client Packages & Archives (Google Drive):** Custom client builds, HTML scripts, offline packages, and community forks are stored on Google Drive rather than directly in this repository.
 

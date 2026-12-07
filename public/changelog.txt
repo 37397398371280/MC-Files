@@ -1,3 +1,21 @@
+V2.2 Changes (26 Commits)
+
+Pages, Styling & Scripting
+- Updated all HTML pages with a new style.
+- Removed the JavaScript and meta refresh tag from index.html.
+- Removed legacy.html.
+
+Legal & Policy
+- Updated the Terms of Use and Privacy Policy to v2.2.3.
+
+Repository & Documentation
+- Updated README.md and SECURITY.md.
+
+SEO, Security & Crawling
+- Updated sitemap.xml, sitemap.html, robots.txt, and security.txt.
+
+---
+
 V2.1.1 Changes (67 Commits)
 
 Navigation, Pages & Scripting

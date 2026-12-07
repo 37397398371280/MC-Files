@@ -5,8 +5,9 @@ Navigation, Pages & Scripting
 - Updated the JavaScript to cancel the automatic redirect when a user clicks any of the new hyperlinks, and fixed it so it also works for the Terms of Use and Privacy Policy link.
 - Added ghr.html to instantly redirect visitors to the GH repository.
 
-Repository & Visibility
+Repository & Documentation
 - Made the GH repository public.
+- Added LICENSE, CONTRIBUTING.md, README.md, and SECURITY.md.
 
 Legal & Policy
 - Updated the Terms of Use and Privacy Policy to v2.2.2.

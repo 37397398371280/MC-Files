@@ -1,9 +1,11 @@
-V2.2 Changes (26 Commits)
+V2.2 Changes (51 Commits)
 
 Pages, Styling & Scripting
 - Updated all HTML pages with a new style.
 - Removed the JavaScript and meta refresh tag from index.html.
 - Removed legacy.html.
+- Renamed instant.html to document.html and updated _redirects accordingly.
+- Added a sitemap.html link to all subpages.
 
 Legal & Policy
 - Updated the Terms of Use and Privacy Policy to v2.2.3.
@@ -12,11 +14,14 @@ Repository & Documentation
 - Updated README.md and SECURITY.md.
 
 SEO, Security & Crawling
-- Updated sitemap.xml, sitemap.html, robots.txt, and security.txt.
+- Updated sitemap.xml (removed legacy.html).
+- Updated sitemap.html (removed legacy.html and changelog.txt, and updated the instant.html entry to document.html).
+- Updated robots.txt to the latest version and added "# Modified for mcfiles.net".
+- Updated the date in security.txt to December 7, 2026.
 
 ---
 
-V2.1.1 Changes (67 Commits)
+V2.1.1 Changes (65 Commits)
 
 Navigation, Pages & Scripting
 - Added new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).

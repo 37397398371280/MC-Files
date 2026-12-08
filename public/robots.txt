@@ -12,6 +12,8 @@
 ###################################################
 ### Version Information ##
 
+# Modified for mcfiles.net
+
 User-agent: 1h4x\.com
 Disallow:/
 User-agent: 360Spider

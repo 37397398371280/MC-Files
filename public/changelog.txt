@@ -1,4 +1,4 @@
-V2.2 Changes (52 Commits)
+V2.2 Changes (59 Commits)
 
 Pages, Styling & Scripting
 - Updated all HTML pages with a new style.
@@ -26,10 +26,10 @@ V2.1.1 Changes (67 Commits)
 Navigation, Pages & Scripting
 - Added new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).
 - Updated the JavaScript to cancel the automatic redirect when a user clicks any of the new hyperlinks, and fixed it so it also works for the Terms of Use and Privacy Policy link.
-- Added ghr.html to instantly redirect visitors to the GH repository.
+- Added ghr.html to instantly redirect visitors to the GitHub repository.
 
 Repository & Documentation
-- Made the GH repository public.
+- Made the GitHub repository public.
 - Added LICENSE, CONTRIBUTING.md, README.md, and SECURITY.md.
 
 Legal & Policy

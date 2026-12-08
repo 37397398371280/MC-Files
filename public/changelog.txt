@@ -1,4 +1,4 @@
-V2.2 Changes (51 Commits)
+V2.2 Changes (52 Commits)
 
 Pages, Styling & Scripting
 - Updated all HTML pages with a new style.
@@ -21,7 +21,7 @@ SEO, Security & Crawling
 
 ---
 
-V2.1.1 Changes (65 Commits)
+V2.1.1 Changes (67 Commits)
 
 Navigation, Pages & Scripting
 - Added new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).

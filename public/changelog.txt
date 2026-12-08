@@ -1,3 +1,11 @@
+V2.2.1 Changes (12 Commits)
+
+SEO, Security & Crawling
+- Added <meta name="robots" content="noindex"> to instant redirect pages so they are not indexed by search engines such as Google and Bing.
+- Updated robots.txt and security.txt.
+
+---
+
 V2.2 Changes (63 Commits)
 
 Pages, Styling & Scripting

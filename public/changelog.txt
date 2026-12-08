@@ -1,4 +1,4 @@
-V2.2 Changes (61 Commits)
+V2.2 Changes (63 Commits)
 
 Pages, Styling & Scripting
 - Updated all HTML pages with a new style.

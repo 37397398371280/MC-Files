@@ -1,3 +1,11 @@
+V2.2.2 Changes (7 Commits)
+
+Routing, Deployment & Crawling
+- Updated wrangler.jsonc to stop automatically enabling production and preview builds on workers.dev URLs.
+- Updated robots.txt and security.txt.
+
+---
+
 V2.2.1 Changes (12 Commits)
 
 SEO, Security & Crawling

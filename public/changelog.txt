@@ -1,4 +1,4 @@
-V2.3.3 Changes (3 Commits)
+V2.3.3 Changes (4 Commits)
 
 Documentation, Security & Crawling
 - Fixed the version numbers in changelog.txt.
@@ -6,7 +6,7 @@ Documentation, Security & Crawling
 
 ---
 
-V2.2.2 Changes (8 Commits)
+V2.3.2 Changes (8 Commits)
 
 Routing, Deployment & Crawling
 - Updated wrangler.jsonc to disable automatic production and preview builds on workers.dev URLs.
@@ -14,7 +14,7 @@ Routing, Deployment & Crawling
 
 ---
 
-V2.2.1 Changes (12 Commits)
+V2.3.1 Changes (12 Commits)
 
 SEO, Security & Crawling
 - Added <meta name="robots" content="noindex"> to instant redirect pages so they are not indexed by search engines such as Google and Bing.
@@ -22,7 +22,7 @@ SEO, Security & Crawling
 
 ---
 
-V2.2 Changes (63 Commits)
+V2.3 Changes (63 Commits)
 
 Pages, Styling & Scripting
 - Updated all HTML pages with a new style.
@@ -45,7 +45,7 @@ SEO, Security & Crawling
 
 ---
 
-V2.1.1 Changes (67 Commits)
+V2.2 Changes (67 Commits)
 
 Navigation, Pages & Scripting
 - Added new hyperlinks to index.html and its ES3-compatible legacy counterpart (legacy.html).

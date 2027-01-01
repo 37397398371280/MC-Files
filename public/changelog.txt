@@ -1,3 +1,23 @@
+V2.4 Changes (7 Commits)
+
+Legal & Policy
+- Updated the Terms of Use and Privacy Policy to v2.3.0.
+- Added a full copyright takedown and counter-notice process.
+- Added a general limitation of liability.
+- Simplified the age requirement.
+- Rewrote the Minecraft disclaimer, added a "not official" notice, and clarified that playable client builds are stored only on Google Drive.
+- Updated the list of data collected and added Discord and Reddit to the third-party services.
+
+Repository & Documentation
+- Updated README.md, SECURITY.md, and CONTRIBUTING.md.
+- Added the PGP key link and safe harbor rule to SECURITY.md.
+- Added contribution permission and no-builds rules to CONTRIBUTING.md.
+
+Security & Crawling
+- Updated robots.txt and security.txt.
+
+---
+
 V2.3.3 Changes (4 Commits)
 
 Documentation, Security & Crawling

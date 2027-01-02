@@ -1,4 +1,4 @@
-V3.4 Changes (9 Commits)
+V2.4 Changes (10 Commits)
 
 Legal & Policy
 - Updated the Terms of Use and Privacy Policy to v2.3.0.
